@@ -1,4 +1,4 @@
-// @plugin v1.0.0
+// @plugin v1.1.0
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 For Better Or Worse
 
