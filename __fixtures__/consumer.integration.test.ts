@@ -160,6 +160,6 @@ export default defineConfig([
       new RegExp(`${ansiEscape}\\[[0-?]*[ -/]*[@-~]`, 'gu'),
       ''
     );
-    expect(plainVitestOutput).toMatch(/Test Files\s+6 passed\s+\(6\)/u);
+    expect(plainVitestOutput).toMatch(/Test Files\s+7 passed\s+\(7\)/u);
   }, 60_000);
 });

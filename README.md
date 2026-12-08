@@ -21,6 +21,7 @@
 | [filename-case](eslint-rules/filename-case/README.md)             | Enforce a case style for filenames and directories, with lowercase extensions. | JavaScript, TypeScript, CSS | `@eslint/css`     | [eslint-plugin-unicorn 77.0.0](https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v77.0.0/rules/filename-case.js)    |
 | [index-reexport-only](eslint-rules/index-reexport-only/README.md) | Keep `index.ts` files to re-exports and reject `index.tsx`.                    | JavaScript, TypeScript      | None              |                                                                                                                              |
 | [no-default-export](eslint-rules/no-default-export/README.md)     | Forbid default exports.                                                        | JavaScript, TypeScript      | None              | [eslint-plugin-import-x 4.17.1](https://github.com/un-ts/eslint-plugin-import-x/blob/v4.17.1/src/rules/no-default-export.ts) |
+| [require-disable-reason](eslint-rules/require-disable-reason/README.md) | Require reasons on disable directives and inline rule-off settings.              | JavaScript, TypeScript      | None              |                                                                                                                              |
 
 ## Setup
 
