@@ -41,7 +41,6 @@ describe('parseHeader', () => {
     expect(parseHeader(readRuleFile('plugin.ts'))).toMatchObject({
       kind: 'plugin',
       name: 'plugin',
-      version: '1.0.0',
     });
   });
 
@@ -91,6 +90,14 @@ describe('parseHeader', () => {
         package: 'change-case',
         version: '5.4.4',
       },
+    });
+  });
+
+  it('should parse plugin headers', () => {
+    expect(parseHeader('// @plugin v1.2.3\n')).toMatchObject({
+      kind: 'plugin',
+      name: 'plugin',
+      version: '1.2.3',
     });
   });
 
